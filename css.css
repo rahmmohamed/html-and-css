@@ -1,142 +1,40 @@
-/* Header principal */
-*{margin:0;
-  padding:0;
+body{
+  background-color: rgb(209, 207, 197);
 }
-.main {
-  background-image:
-    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
-    url("1.jpg");
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  height: 100vh;
+.inp{
+  border: 2px solid #333;
+  border-radius: 8px;   /* smooth corners = premium vibe */
+  padding: 8px 12px;    /* space inside the input */
+  outline: none;  }
+.uppButton{
+  /* smooth corners = premium vibe */
+  padding: 8px 12px;    /* space inside the input */
+background-color: rgb(135, 172, 135);
+cursor: pointer; 
+text-decoration-color: aliceblue;
+}
+.upperbar{
+ 
+  position: absolute;
+
+  top: 100px;
+  left: 700px;
+
+display: flex;
+ gap: 20px;
+
+}
+.WeatherSection{
+width: 300px;
+  height: 200px;
+  background: linear-gradient(180deg, #69c2eb, #e4da86);
+  position: absolute;
+
+  top: 200px;
+  left: 700px;
+
+     display: flex;
+  flex-direction: column;
+  gap: 30px; /* espace entre les éléments */
 }
 
-.header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  padding: 10px 20px;
-  color: white;
-  margin:20px 0px;
-}
-
-/* Logo */
-.logo {
-  font-size: 30px;
-  color: rgb(206, 138, 13);
-  font-family: "Asset", serif;
-  font-weight: 400;
-}
-
-/* Menu liens */
-.menu {
-  display: flex;
-  gap: 20px;
-}
-
-.menu a {
-  color: white;
-  text-decoration: none;
-  font-weight: 500;
-  cursor: pointer;
-}
-
-/* Search container */
-.search-container {
-  display: flex;
-  align-items: center;
-  gap: 5px;
-}
-
-.search-container input {
-  padding: 5px 10px;
-  border-radius: 5px;
-  border: none;
-  outline: none;
-}
-
-/* Bouton rectangle */
-.btn {
-  padding: 8px 20px;
-  border: none;
-  border-radius: 5px;
-  background: #d49011;
-  color: white;
-  cursor: pointer;
-}
-
-.org{
-  color: #d49011;
-}
-
-.Big{
-  font-size: 30px;
-}
-
-.paragraph{
-  font-size: medium;
-  padding-left: 40px;
-}
-
-.Botton-right{
- padding: 20px 20px;
-  color: rgb(3, 2, 0);
-  background: orange;
- border: 0px;
- border-radius: 20px;
-}
-
-.middlebutton{
-  padding: 30px 150px ;
-}
-
-.middle{
-  padding: 220px 22px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 500px;
-}
-
-/* 🔥🔥 TA BOX NOIRE — VERSION FIXÉE 🔥🔥 */
-.Left{
-  width: 500px;
-  height: 400px;
-  background-color: #000000;
-  border-radius: 10px;
-
-  display: flex;
-  flex-direction: column;      /* empile tout verticalement */
-  justify-content: space-around; /* espace entre éléments */
-  align-items: center;          /* centre boutons + inputs */
-  padding: 25px;
-}
-
-/* Style des inputs À L'INTÉRIEUR DE LA BOX */
-.Left input {
-  width: 80%;
-  padding: 10px;
-  border-radius: 8px;
-  border: none;
-  outline: none;
-}
-
-/* Tes boutons gardent ton style */
-.First-button-button{
-  padding: 15px 40px;
-  border: none;
-  border-radius: 20px;
-  background: rgb(233, 232, 230);
-  color: rgb(223, 155, 9);
-  cursor: pointer;
-}
-
-.Second-button-button{
-  padding: 15px 40px;
-  border: none;
-  border-radius: 20px;
-  background: rgb(199, 143, 32);
-  color: rgb(223, 155, 9);
-  cursor: pointer;
-}
